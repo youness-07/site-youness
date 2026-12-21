@@ -176,8 +176,8 @@ img, svg { display:block; max-width:100%; }
 
 /* PHOTO */
 .photo-block { border: 1px solid var(--line); background: var(--paper-warm); }
-.photo-frame { padding: 40px; display: flex; align-items: center; justify-content: center; min-height: 300px; color: var(--muted); border-bottom: 1px solid var(--line); }
-.photo-frame svg { width: 160px; height: 180px; }
+.photo-frame { padding: 0; display: block; aspect-ratio: 4 / 5; overflow: hidden; color: var(--muted); border-bottom: 1px solid var(--line); }
+.photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
 .photo-caption { padding: 16px 20px; display: flex; flex-direction: column; gap: 4px; }
 .photo-caption .mono { font-size: 0.75rem; color: var(--gold); letter-spacing: 0.06em; }
 .photo-caption span:last-child { font-size: 0.9rem; color: var(--muted); }
